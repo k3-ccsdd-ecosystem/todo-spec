@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "tool": {
+    "name": "gate-checker",
+    "version": "0.1.0"
+  },
+  "stage": 2,
+  "gate": "GATE-2",
+  "title": "UX 承認",
+  "mode": "artifacts",
+  "checkedAt": "2026-11-28T07:19:21.057Z",
+  "commit": "1ed4fcd840662d9b9c73171e23d07cf3e481d8f0",
+  "dirty": false,
+  "rules": "stage-2.json",
+  "passed": true,
+  "summary": {
+    "checks": 13,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0,
+    "warnings": 0
+  },
+  "checks": [
+    {
+      "id": "artifact:personas",
+      "title": "2-1 ペルソナとジャーニー",
+      "target": "docs/02-ux/personas.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "gherkin:stories",
+      "title": "2-2 ユーザーストーリーと受け入れ条件",
+      "target": "docs/02-ux/stories/*.feature",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:screens",
+      "title": "2-3 画面遷移",
+      "target": "docs/02-ux/screens.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:mvp",
+      "title": "2-4 MVP スライス",
+      "target": "docs/02-ux/mvp.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:format",
+      "title": "ID の形式",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:duplicate",
+      "title": "ID の重複",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:unresolved",
+      "title": "ID 参照の解決",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "coverage:story-persona",
+      "title": "全ストーリーがペルソナを参照",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "coverage:story-screen",
+      "title": "全ストーリーに画面",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "coverage:story-mvp",
+      "title": "全ストーリーが MVP スライスで分類済み",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "coverage:screen-story",
+      "title": "全画面がストーリーを参照",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "coverage:persona-journey",
+      "title": "全ペルソナにジャーニー",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "coverage:persona-used",
+      "title": "全ペルソナがストーリーで使われている",
+      "status": "pass",
+      "findings": []
+    }
+  ],
+  "ids": {
+    "US": [
+      "US-1",
+      "US-2",
+      "US-3",
+      "US-4"
+    ],
+    "US-AC": [
+      "US-1-AC1",
+      "US-1-AC2",
+      "US-2-AC1",
+      "US-2-AC2",
+      "US-3-AC1",
+      "US-3-AC2",
+      "US-4-AC1",
+      "US-4-AC2"
+    ],
+    "CST": [
+      "CST-1",
+      "CST-2",
+      "CST-3",
+      "CST-4",
+      "CST-5",
+      "CST-6",
+      "CST-7"
+    ],
+    "PER": [
+      "PER-1"
+    ],
+    "SCR": [
+      "SCR-1"
+    ]
+  }
+}
