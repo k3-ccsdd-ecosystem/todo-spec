@@ -8,8 +8,8 @@
   "gate": "GATE-1",
   "title": "追求判定",
   "mode": "artifacts",
-  "checkedAt": "2026-11-28T04:51:32.032Z",
-  "commit": "03910e5b176152be056aa2c6e5d5f30bbdc3a723",
+  "checkedAt": "2026-11-28T05:36:50.824Z",
+  "commit": "f333ca9980a0e14a92b4f1f55cf6803088e7013d",
   "dirty": false,
   "rules": "stage-1.json",
   "passed": true,
@@ -91,8 +91,7 @@
       "CST-4",
       "CST-5",
       "CST-6",
-      "CST-7",
-      "CST-8"
+      "CST-7"
     ]
   }
 }
