@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "tool": {
+    "name": "gate-checker",
+    "version": "0.1.0"
+  },
+  "stage": 1,
+  "gate": "GATE-1",
+  "title": "追求判定",
+  "mode": "artifacts",
+  "checkedAt": "2026-11-28T06:01:48.307Z",
+  "commit": "ca135bfca9b9e4769ce2a0d07afb189585693988",
+  "dirty": false,
+  "rules": "stage-1.json",
+  "passed": true,
+  "summary": {
+    "checks": 9,
+    "failed": 0,
+    "skipped": 1,
+    "errors": 0,
+    "warnings": 0
+  },
+  "checks": [
+    {
+      "id": "artifact:brainstorm",
+      "title": "1-2 ブレスト記録",
+      "target": "docs/01-planning/brainstorm.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:concept",
+      "title": "1-3 企画書",
+      "target": "docs/01-planning/concept.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:research",
+      "title": "1-4 調査メモ",
+      "target": "docs/01-planning/research.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:as-is",
+      "title": "1-5 現状調査報告",
+      "target": "docs/01-planning/as-is.md",
+      "status": "skip",
+      "findings": [],
+      "reason": "docs/01-planning/plan-path.md の「開発パターン」が「既存」ではない"
+    },
+    {
+      "id": "artifact:constraints",
+      "title": "1-6 制約一覧",
+      "target": "docs/01-planning/constraints.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "artifact:plan-path",
+      "title": "1-7 計画パス",
+      "target": "docs/01-planning/plan-path.md",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:format",
+      "title": "ID の形式",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:duplicate",
+      "title": "ID の重複",
+      "status": "pass",
+      "findings": []
+    },
+    {
+      "id": "ids:unresolved",
+      "title": "ID 参照の解決",
+      "status": "pass",
+      "findings": []
+    }
+  ],
+  "ids": {
+    "CST": [
+      "CST-1",
+      "CST-2",
+      "CST-3",
+      "CST-4",
+      "CST-5",
+      "CST-6",
+      "CST-7"
+    ]
+  }
+}
